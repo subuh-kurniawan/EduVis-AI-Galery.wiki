@@ -1,0 +1,1 @@
+**EduVis AI Gallery** · Dikembangkan oleh **Subuh Kurniawan (EduVis Project)** · [Showcase](https://subuh-kurniawan.github.io/EduVis-AI-Galery/) · [GitHub](https://github.com/subuh-kurniawan/EduVis-AI-Galery)
